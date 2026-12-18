@@ -6,8 +6,7 @@
  * @version 1.0
  */
 
-import java.MATH;
-
+//import java.math.*;
 
 public class Cerchio {
 
@@ -18,6 +17,11 @@ public class Cerchio {
     public Cerchio(float radius){
 
         this.raggio = radius;
+    }
+
+    public float getRaggio(){
+
+        return this.raggio;
     }
 
 
@@ -35,6 +39,7 @@ public class Cerchio {
 
     // Metodo per calcolare la circonferenza
     public float circonferenza(){
-        return (2 * raggio * Math.PI);
+        float circonferenza = (float) (2 * raggio * Math.PI);
+        return circonferenza;
     }
 }

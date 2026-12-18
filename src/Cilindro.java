@@ -3,10 +3,15 @@ public class Cilindro extends Cerchio{
     private float altezza;
     private float vol;
 
-    public Cilindro(float height) {
-        super(radius);
+    public Cilindro(float height, float raggio) {
+        super(raggio);
         
         this.altezza = height;
+    }
+
+    public float getAltezza(){
+
+        return this.altezza;
     }
     
     public void setAltezza(float height){
