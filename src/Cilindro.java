@@ -1,9 +1,10 @@
 public class Cilindro extends Cerchio{
 
     private float altezza;
+    private float vol;
 
-    public Cilindro(float radius, float areus, float height) {
-        super(radius, areus);
+    public Cilindro(float height) {
+        super(radius);
         
         this.altezza = height;
     }
@@ -11,9 +12,10 @@ public class Cilindro extends Cerchio{
     public void setAltezza(float height){
         this.altezza = height;
     }
+
     public float volume(){
         // usa il metodo ereditato
-        float vol = area() * altezza;
+        vol = area() * this.altezza;
 
         return vol;
     }

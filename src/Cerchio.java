@@ -5,22 +5,36 @@
  * @author Matteo Palmioli
  * @version 1.0
  */
+
+import java.MATH;
+
+
 public class Cerchio {
 
     private float raggio;
     private float area;
 
 
-    public Cerchio(float radius, float areus){
+    public Cerchio(float radius){
 
         this.raggio = radius;
-        this.area = areus;
     }
 
+
+    public void setRaggio(float radius){
+        this.raggio = radius;
+    }
+    
+    // Metodo per calcolare l'area del cerchio
     public float area(){
 
-        this.area = (float) (3.14 * (raggio*raggio));
+        this.area = (float) (Math.PI * (raggio*raggio));
 
         return area;
+    }
+
+    // Metodo per calcolare la circonferenza
+    public float circonferenza(){
+        return (2 * raggio * Math.PI);
     }
 }
